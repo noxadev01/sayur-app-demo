@@ -1,0 +1,78 @@
+1. Sistem Transaksi
+
+    Scan Barcode: Tambahkan produk cepat dengan scan barcode seperti sistem ritel modern
+
+    Multi-produk: Bisa menambahkan beberapa produk sekaligus dalam satu transaksi
+
+    Pembayaran Fleksibel: Support tunai, QRIS, dan metode pembayaran digital
+
+    Struk Otomatis: Cetak struk profesional dengan detail transaksi lengkap
+
+2. Dashboard Analytics
+
+    Ringkasan performa harian (pendapatan, transaksi, produk terjual)
+
+    Notifikasi stok rendah
+
+    Produk terlaris
+
+    Grafik penjualan 7 hari terakhir
+
+3. Manajemen Produk & Stok
+
+    Input produk baru dengan detail lengkap (harga beli/jual, kategori, satuan)
+
+    Update stok masuk dan keluar
+
+    Riwayat perubahan stok
+
+    Peringatan stok hampir habis
+
+4. Laporan & Analisis
+
+    Laporan penjualan harian/mingguan/bulanan
+
+    Analisis profit per produk
+
+    Ekspor laporan (PDF/Excel)
+
+    Trend profit 30 hari
+
+    Sistem Autentikasi & Role Management
+
+    Level Pengguna:
+
+    
+    fitur akan mendatang (Belum dibuat)
+
+1. Super Admin
+
+    Hak Akses: Full system control
+
+    Fitur Khusus:
+
+        Manage semua user ( staff)
+
+        Setup cabang/toko
+
+        Akses laporan semua outlet
+
+        Konfigurasi sistem global
+
+        Backup & restore data
+
+2. Staff Kasir
+
+    Hak Akses: Operasional harian
+
+    Fitur Khusus:
+
+        Transaksi penjualan
+
+        Scan barcode
+
+        Cetak struk
+
+        Return barang
+
+        Lihat stok (hanya baca)
